@@ -1,0 +1,5 @@
+Copy and paste this into your Mastra workflow playground:
+
+{
+  "markdownContent": "# 3.1 Onboarding & Registration\n\n## Overview\n\nNew user lands on registration page and completes the onboarding process.\n\n## Actor\n\nNew user\n\n## Goal\n\nComplete user registration and onboarding successfully\n\n## Main Path\n\n1. User fills out registration form with required fields\n2. User accepts terms and conditions\n3. System sends verification email\n4. User clicks verification link\n5. User is logged in and redirected to Welcome Page\n\n## Alternatives\n\n- User can skip optional fields like interests\n- System may process social media data for faster setup\n- Loading screen appears during personalization\n- First-time users get additional interview prep guidance\n\n## Expected Result\n\nUser is fully registered and logged into the system with access to their personalized dashboard."
+}
