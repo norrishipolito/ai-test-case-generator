@@ -8,3 +8,4 @@ dist
 *.db-*
 /test-inputs
 /test-outputs
+service-account.json
