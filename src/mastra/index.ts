@@ -1,4 +1,4 @@
-import 'dotenv/config';
+import "dotenv/config";
 import { Mastra } from "@mastra/core/mastra";
 import { PinoLogger } from "@mastra/loggers";
 import { LibSQLStore } from "@mastra/libsql";
@@ -9,10 +9,16 @@ import { parserAgent } from "./agents/parser-agent";
 import { testCaseGeneratorAgent } from "./agents/test-case-generator-agent";
 import { sheetSyncGeneratorAgent } from "./agents/sheet-sync-generator-agent";
 import { testCaseGoogleWorkflow } from "./workflows/test-case-google-workflow";
+import { testCaseCsvWorkflow } from "./workflows/test-case-csv-workflow";
 import { sheetSyncGoogleAgent } from "./agents/sheet-sync-google-agent";
 
 export const mastra = new Mastra({
-  workflows: { weatherWorkflow, testCaseWorkflow, testCaseGoogleWorkflow },
+  workflows: {
+    weatherWorkflow,
+    testCaseWorkflow,
+    testCaseGoogleWorkflow,
+    testCaseCsvWorkflow,
+  },
   agents: {
     weatherAgent,
     parserAgent,
